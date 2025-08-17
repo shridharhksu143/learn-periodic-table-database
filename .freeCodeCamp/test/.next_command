@@ -119,3 +119,135 @@ git status
 git add .
 git commit -m "feet: if and while loop for filter and display"
 git status
+git checkout main
+git branch
+git merge feet/connect-to-database
+git branch -d feet/connect-to-database
+git branch
+git log
+git log --oneline
+./elements.sh 1
+./elements.sh
+git add .
+git commit -m "fix: echo location changed and arg input method changed"
+git log --oneline
+./elements.sh 2
+help [[
+help expression
+echo 1
+echo 1
+echo 1
+echo 1
+echo $a
+echo a
+echo 1
+echo 1
+__vsc_prompt_cmd_original
+__vsc_prompt_cmd_original
+__vsc_prompt_cmd_original
+echo 1
+__vsc_prompt_cmd_original
+__vsc_prompt_cmd_original
+__vsc_prompt_cmd_original
+__vsc_prompt_cmd_original
+__vsc_prompt_cmd_original
+clear
+./elements.sh a
+./elements.sh a
+./elements.sh ah
+./elements.sh H
+git status
+git log
+git add .
+git commit -m "feet: elif added to check for symbol"
+mv elements.sh element.sh
+ls --color=auto
+.element.sh
+/.element.sh
+/.element.sh
+./element.sh
+./element.sh
+./element.sh 1
+./element.sh H
+./element.sh H
+./element.sh H
+./element.sh H
+./element.sh H
+./element.sh
+./element.sh
+./element.sh
+./element.sh H
+./element.sh Li
+./element.sh Li
+./element.sh Hydrogen
+./element.sh
+./element.sh Hydrogen
+./element.sh H
+./element.sh H
+./element.sh Hydrogen
+./element.sh Hydrogen
+./element.sh H
+./element.sh H
+./element.sh Hydrogen
+./element.sh Hydrogen
+./element.sh 1
+git log
+git log --oneline
+git status
+git add .
+git commit -m "chore: script completed"
+git log --oneline
+git rebase -i HEAD~6
+git rebase -i HEAD~6
+git rebase -i HEAD~5
+git rebase -i HEAD~6
+git rebase -i HEAD~5
+git rebase -i HEAD~5
+git rebase -i HEAD~5
+git log --oneline
+git rebase -i HEAD~5
+git log --oneline
+git rebase -i HEAD~6
+git reflog show --all
+git reflog show --all
+git log --oneline
+git show 5ef442f
+git checkout -b recovery-branch 5ef442f
+git add .
+git commit --amend
+git branch
+git branch main
+git checkout main
+git branch -d recovery-branch
+git merge recovery-branch
+git branch
+git merge recovery-branch
+git merge recovery-branch --allow-unrelated-histories
+git rebase -i --root
+git branch
+git checkout recovery-branch
+git branch
+git rebase main
+git rebase -i --root
+git rebase -i --root
+git rebase -i --root
+git log --oneline
+git rebase -i --root
+psql --username=freecodecamp --dbname=periodic_table
+git rebase main
+git checkout main
+git branch
+git branch -d recovery-branch
+git branch
+git add .
+git commit -m "git log corrected and completed"
+git status
+git rebase -i --root
+git rebase -i --root
+./element.sh
+./element.sh 1
+./element.sh 1
+git branch
+git status
+git add .
+git commit -m "fix: type column delition corrected"
