@@ -251,3 +251,20 @@ git branch
 git status
 git add .
 git commit -m "fix: type column delition corrected"
+git remote -v
+git add remote origin https://github.com/shridharhksu143/freecodecamp_courses.git
+git remote add origin https://github.com/shridharhksu143/freecodecamp_courses.git
+git remote -v
+git push periodic_table
+git push -u periodic_table
+git checkout -b periodic_table
+git push -u periodic_table
+git branch
+git checkout main
+git branch -d periodic_table
+git push -u origin main
+__vsc_prompt_cmd_original
+pg_dump -cC --insert -U freecodecamp periodic_table > periodic_table.sql
+git add .
+git commit -m "pg_dump periodic_table.sql done"
+git push origin main
